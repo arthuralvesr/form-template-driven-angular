@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { FichaMat } from './form/ficha-mat/ficha-mat';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [FichaMat],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
